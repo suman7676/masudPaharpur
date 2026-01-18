@@ -51,13 +51,13 @@ export default function PicnicService() {
                 </h3>
                 <div className="space-y-4">
                   <div className="bg-green-50 p-4 rounded-lg">
-                    <p className="text-lg font-semibold text-green-800">ডে প্যাকেজ</p>
+                    <p className="text-lg font-semibold text-green-800">ডে প্যাকেজ (১) </p>
                     <p className="text-gray-700">সকাল ৮টা - সন্ধ্যা ৬টা</p>
                     <p className="text-green-700 font-bold mt-2">৩০০০-৫০০০ টাকা</p>
                   </div>
                   
                   <div className="bg-blue-50 p-4 rounded-lg">
-                    <p className="text-lg font-semibold text-blue-800">হাফ ডে প্যাকেজ</p>
+                    <p className="text-lg font-semibold text-blue-800">ডে প্যাকেজ (২)</p>
                     <p className="text-gray-700">৫ ঘণ্টা</p>
                     <p className="text-blue-700 font-bold mt-2">২০০০-৩০০০ টাকা</p>
                   </div>

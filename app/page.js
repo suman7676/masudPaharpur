@@ -8,7 +8,6 @@ import ServiceCards from "@/components/ServiceCards";
 import RoomService from "@/components/RoomService";
 import FoodService from "@/components/FoodService";
 import PicnicService from "@/components/PicnicService";
-import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Header&Footer/Footer";
 
 export default function Home() {
@@ -37,7 +36,7 @@ export default function Home() {
       <PicnicService/>
 
       {/* Contact Section */}
-     <ContactSection/>
+    
 
       {/* Footer */}
       <Footer/>

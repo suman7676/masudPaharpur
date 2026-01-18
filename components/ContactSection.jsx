@@ -4,7 +4,7 @@ import React from 'react'
 
 export default function ContactSection() {
   return (
-     <section id="contact" className="py-16 bg-green-800 text-white px-4">
+     <section id="contact" className="py-4 bg-green-800 text-white px-4">
         <div className="container mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">
             যোগাযোগ করুন
@@ -41,7 +41,7 @@ export default function ContactSection() {
             <div className="flex flex-col items-center text-center">
               <MapPin className="w-12 h-12 mb-4" />
               <h3 className="text-xl font-bold mb-2">ঠিকানা</h3>
-              <p>পাহারপুর, বদলগাছী</p>
+              <p>পাহাড়পুর, বদলগাছী</p>
               <p>নওগাঁ, বাংলাদেশ</p>
             </div>
           </div>

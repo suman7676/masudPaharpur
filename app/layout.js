@@ -13,12 +13,45 @@ const geistMono = localFont({
   weight: "100 900",
 });
 
+
+
 export const metadata = {
-  title: "Paharpur Rochita Hotel",
-  description: "Paharpur Rochita Hotel official website",
+  title: "Paharpur Rochita Hotel | Best Hotel in Paharpur",
+  description:
+    "Paharpur Rochita Hotel এ রয়েছে আরামদায়ক রুম, পিকনিক স্পট ও সুস্বাদু খাবার।",
+
+  keywords: [
+    "Paharpur hotel",
+    "Best hotel in Paharpur",
+    "Rochita Hotel",
+    "Naogaon hotel",
+  ],
+
   icons: {
-    icon: "/paharpur.png",
-    apple: "/paharpur.png",
+    icon: "/logopaharpur.jpeg",         // browser favicon
+    shortcut: "/logopaharpur.jpeg",  // old browser support
+    apple: "/logopaharpur.jpeg",  // iPhone/iPad
+  },
+
+  openGraph: {
+    title: "Paharpur Rochita Hotel",
+    description: "Comfortable rooms & picnic facilities in Paharpur",
+    url: "https://paharpurrochitahotel.com",
+    siteName: "Paharpur Rochita Hotel",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+      },
+    ],
+    locale: "bn_BD",
+    type: "website",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
   },
 };
 

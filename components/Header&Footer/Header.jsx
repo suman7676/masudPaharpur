@@ -1,5 +1,6 @@
 import { Menu, TreePine, X } from 'lucide-react';
 import Image from 'next/image';
+import Link from 'next/link';
 import React, { useState } from 'react'
 
 export default function Header() {
@@ -13,18 +14,18 @@ export default function Header() {
   return (
     <>
     {/* Header */}
-      <header className="fixed w-full top-0 z-50 mb-8 bg-white shadow-md">
+      <header className="fixed w-full top-0 z-50 bg-white shadow-md">
         <nav className="container mx-auto px-4 py-4 flex items-center justify-between">
           <div className="flex items-center space-x-2">
             <Image
-               src="/paharpur.png"
-              alt="পাহারপুর রচিতা হোটেল"
+               src="/logopaharpur.jpeg"
+              alt="পাহাড়পুর রচিতা হোটেল"
                width={80}
                height={80}
                className="text-green-700 "
               />
             
-            <h1 className="text-2xl font-bold text-green-800">পাহারপুর রচিতা হোটেল</h1>
+            <h1 className="text-2xl font-bold text-green-800">পাহাড়পুর রচিতা হোটেল</h1>
           </div>
           
           {/* Desktop Menu */}
@@ -43,6 +44,7 @@ export default function Header() {
                 {section === 'contact' && 'যোগাযোগ'}
               </button>
             ))}
+            {/* <Link href={"/products"}>test</Link> */}
           </div>
 
           {/* Mobile Menu Button */}
